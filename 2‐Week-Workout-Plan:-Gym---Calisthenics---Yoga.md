@@ -9,7 +9,7 @@
 
 ---
 
-### **🔹 Monday – Gym (Lower Body) + Mobility**
+### **🔹 Sunday – Gym (Lower Body) + Mobility**
 - **Warm-up (5-10 min)**  
   - 5 min treadmill walk  
   - Bodyweight Squats × 10  
@@ -29,7 +29,7 @@
 
 ---
 
-### **🔹 Tuesday – Calisthenics + Yoga**
+### **🔹 Monday – Calisthenics + Yoga**
 - **Calisthenics (2-3 sets each, rest 45 sec)**  
   1️⃣ **Incline Push-ups** – 10 reps  
   2️⃣ **Wall/Assisted Dips** – 8 reps  
@@ -45,7 +45,7 @@
 
 ---
 
-### **🔹 Wednesday – Gym (Upper Body) + Light Cardio**
+### **🔹 Tuesday – Gym (Upper Body) + Light Cardio**
 - **Warm-up (5-10 min)**  
   - Shoulder Rolls × 10  
   - Resistance Band Pull-Aparts × 10  
@@ -67,7 +67,7 @@
 
 ---
 
-### **🔹 Thursday – Active Recovery (Yoga + Walking)**
+### **🔹 Wednesday – Active Recovery (Yoga + Walking)**
 - **Yoga Flow (15-20 min, hold poses for 30 sec)**  
   - Child’s Pose  
   - Pigeon Pose  
@@ -79,7 +79,7 @@
 
 ---
 
-### **🔹 Friday – Gym (Full Body)**
+### **🔹 Thursday – Gym (Full Body)**
 - **Warm-up (5-10 min)**  
   - Jump Rope (2 min)  
   - Hip Circles × 10  
@@ -99,7 +99,7 @@
 
 ---
 
-### **🔹 Saturday – Calisthenics + Light Running**
+### **🔹 Friday – Calisthenics + Light Running**
 - **Calisthenics (2-3 sets each, rest 45 sec)**  
   1️⃣ **Bodyweight Squats** – 15 reps  
   2️⃣ **Incline Push-ups** – 12 reps  
@@ -114,7 +114,7 @@
 
 ---
 
-### **🔹 Sunday – Active Recovery or Rest**
+### **🔹 Saturday– Active Recovery or Rest**
 - **Option 1:**  
   - Light Yoga & Walk  
 - **Option 2:**  
